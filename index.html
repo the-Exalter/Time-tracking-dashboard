@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ^ displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="wrapper">
+    <div class="outer-container">
+      <div id="profile">
+        <div id="profile-info">
+          <img class="profile-img" src="./images/image-jeremy.png" alt="profile-image">
+          <div class="profile-txt">
+            <p>
+              Report for
+            </p>
+            <h1>
+              Jeremy Robson
+            </h1>
+          </div>
+        </div>
+        <!--^------------------Innner Container---------------- -->
+        <div class="inner-container">
+          
+          
+          <!-- <button type="button" id="daily">
+            Daily
+          </button> -->
+          <label for="daily"><input type="radio" name="timeframe" id="daily">Daily</label>
+          <label for="weekly"><input type="radio" name="timeframe" id="weekly">Weekly</label>
+          <label for="monthly"><input type="radio" name="timeframe" id="monthly">Monthly</label>
+            <!-- Monthly
+          </button> -->
+        </div>
+      </div>
+      <!--^----------------Work Container------------------>
+      <div id="work" class="containers">
+        <div class="inner-container">
+          <div class="title-row">
+            <p>
+              Work
+            </p>
+            <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                fill="#BBC0FF" fill-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="stats">
+            <h1 class="total-time">
+              32hrs
+            </h1>
+            <div class="last-container">
+              <p class="last">
+                Last Week
+              </p>
+              <span>
+                -
+              </span>
+              <p class="last-total">
+                36hrs
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--^----------------Play Container------------------>
+      <div id="play" class="containers">
+        <div class="inner-container">
+          <div class="title-row">
+            <p>
+              Play
+            </p>
+            <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                fill="#BBC0FF" fill-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="stats">
+            <h1 class="total-time play">
+              32hrs
+            </h1>
+            <div class="last-container">
+              <p class="last">
+                Last Week
+              </p>
+              <span>
+                -
+              </span>
+              <p class="last-total play">
+                36hrs
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--^----------------Study Container------------------>
+      <div id="study" class="containers">
+        <div class="inner-container">
+          <div class="title-row">
+            <p>
+              Study
+            </p>
+            <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                fill="#BBC0FF" fill-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="stats">
+            <h1 class="total-time study">
+              32hrs
+            </h1>
+            <div class="last-container">
+              <p class="last">
+                Last Week
+              </p>
+              <span>
+                -
+              </span>
+              <p class="last-total study">
+                36hrs
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--^----------------Exercise Container------------------>
+      <div id="exercise" class="containers">
+        <div class="inner-container">
+          <div class="title-row">
+            <p>
+              Exercise
+            </p>
+            <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                fill="#BBC0FF" fill-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="stats">
+            <h1 class="total-time exercise">
+              32hrs
+            </h1>
+            <div class="last-container">
+              <p class="last">
+                Last Week
+              </p>
+              <span>
+                -
+              </span>
+              <p class="last-total exercise">
+                36hrs
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--^----------------Social Container------------------>
+      <div id="social" class="containers">
+        <div class="inner-container">
+          <div class="title-row">
+            <p>
+              Social
+            </p>
+            <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                fill="#BBC0FF" fill-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="stats">
+            <h1 class="total-time social">
+              32hrs
+            </h1>
+            <div class="last-container">
+              <p class="last">
+                Last Week
+              </p>
+              <span>
+                -
+              </span>
+              <p class="last-total social">
+                36hrs
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--^----------------Self Care Container------------------>
+      <div id="self-care" class="containers">
+        <div class="inner-container">
+          <div class="title-row">
+            <p>
+              Self Care
+            </p>
+            <svg width="21" height="5" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                fill="#BBC0FF" fill-rule="evenodd" />
+            </svg>
+          </div>
+          <div class="stats">
+            <h1 class="total-time self-care">
+              32hrs
+            </h1>
+            <div class="last-container">
+              <p class="last">
+                Last Week
+              </p>
+              <span>
+                -
+              </span>
+              <p class="last-total self-care">
+                36hrs
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./index.js"></script>
+
+  <!-- Report for
+  Jeremy Robson
+
+  Daily
+  Weekly
+  Monthly
+
+  Work
+  5hrs daily
+  Previous - 7hrs daily
+  32hrs weekly
+  Previous - 36hrs weekly
+  103hrs monthly
+  Previous - 128hrs monthly
+
+  Play
+  1hr  daily
+  Previous - 2hrs  daily
+  10hrs  weekly
+  Previous - 8hrs  weekly
+  23hrs  monthly
+  Previous - 29hrs  monthly
+
+  Study
+  0hrs  daily
+  Previous - 1hr  daily
+  4hrs  weekly
+  Previous - 7hrs  weekly
+  13hrs  monthly
+  Previous - 19hrs  monthly
+
+  Exercise
+  1hr  daily
+  Previous - 1hr daily
+  4hrs  weekly
+  Previous - 5hrs  weekly
+  11hrs  monthly
+  Previous - 18hrs  monthly
+
+  Social
+  1hr  daily
+  Previous - 3hrs daily
+  5hrs  weekly
+  Previous - 10hrs weekly
+  21hrs  monthly
+  Previous - 23hrs  monthly
+
+  Self Care
+  0hrs  daily
+  Previous - 1hr  daily
+  2hrs  weekly
+  Previous - 2hrs  weekly
+  7hrs  monthly
+  Previous - 11hrs monthly -->
+
+
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>. -->
+  </div>
+</body>
+
+</html>
